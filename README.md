@@ -15,23 +15,12 @@ Cette extension Chrome donne la priorité visuelle au refus sur les bandeaux de 
 
 Garde ce dossier à son emplacement tant que l’extension est installée. Après une modification des fichiers, clique sur **Actualiser** (↻) sur la fiche de l’extension dans `chrome://extensions/`, puis recharge la page à tester.
 
-## Essai sur SiteW
-
-Ouvre [SiteW](https://www.sitew.com/) et attends que le bandeau de cookies apparaisse. Avant de cliquer, vérifie les trois boutons.
-
-| Bouton | Résultat attendu |
-| --- | --- |
-| Non merci | Grand bouton jaune sur toute la première ligne |
-| Je choisis | Bouton de personnalisation accessible sur la deuxième ligne |
-| Ok pour moi | Petit bouton gris sur la deuxième ligne |
-
-Quand tu cliques sur **Non merci**, SiteW ferme le bandeau et mémorise ton refus.
 
 ## Dépannage
 
 ### Le bandeau disparaît avant tout clic
 
-Désactive temporairement **Non merci !** dans `chrome://extensions/`, puis recharge la page pour comparer. Si le bandeau reste absent, le site a peut-être déjà enregistré ton choix ou une autre extension masque les demandes de consentement. Sur SiteW, le lien **Gestion des cookies** en bas de page permet de revoir tes préférences.
+Désactive temporairement **Non merci !** dans `chrome://extensions/`, puis recharge la page pour comparer. Si le bandeau reste absent, le site a peut-être déjà enregistré ton choix ou une autre extension masque les demandes de consentement. 
 
 ### Les boutons ne changent pas
 
