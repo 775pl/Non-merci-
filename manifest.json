@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Non merci !",
+  "version": "1.0.1",
+  "description": "Agrandit le refus et réduit l’acceptation sur les bandeaux cookies et les invitations à une newsletter.",
+  "content_scripts": [{
+    "matches": ["https://*/*", "http://*/*"],
+    "all_frames": true,
+    "js": ["content.js"],
+    "css": ["content.css"]
+  }]
+}
